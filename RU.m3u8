@@ -1,0 +1,809 @@
+#EXTM3U
+
+#EXTINF:-1,Чистая волна
+https://stream.purewave.ru:8443/live128.mp3
+
+#EXTINF:-1,Новая жизнь
+https://nlradio.net/stream/nlradio-low.aac
+
+#EXTINF:-1,Волна Счастья
+https://listen.radioking.com/radio/562580/stream/622265
+
+#EXTINF:-1,Ru Worship
+https://s.ruworship.ru:8005/radio
+
+#EXTINF:-1,Детское христианское радио
+https://live.detskoeradio.org/radio.mp3
+
+#EXTINF:-1,Трансмировое радио
+https://eu3.fastcast4u.com/proxy/twr0?mp=/;
+
+#EXTINF:-1,Русское Христианское Радио
+http://193.124.178.28:8100/stream
+
+#EXTINF:-1,Семейное Радио Эли
+https://icecast.pereraadio.ee:9000/Semeinoje
+
+#EXTINF:-1,RadioMv Славянское
+https://prcz2.radiomv.live:8452/slavic.mp3
+
+#EXTINF:-1,Радио 123
+https://de1.internet-radio.com/proxy/belradio123/stream
+
+#EXTINF:-1,Світле радіо Еммануїл
+https://online.svitle.org:6729/fm
+
+#EXTINF:-1,Голос Надії
+http://stream.hope.ua:7777/golos/128
+
+#EXTINF:-1,Христиаское радио Сибири
+https://listen10.myradio24.com/63908
+
+#EXTINF:-1,Три Ангела
+https://radio.3angels.ru/live
+
+#EXTINF:-1,Пилигрим
+https://radiopilgrim.ru/icecast/live
+
+#EXTINF:-1,Мессианское радио Орэну
+myradio24.com/ru/player/orenu
+
+#EXTINF:-1,RadioMV Музыка
+https://stream.radiomv.com/stream/slavic-music.m3u
+
+#EXTINF:-1,Новое радио Детям
+https://st.newradio.biz:8000/kids?1780501235495
+
+#EXTINF:-1,Радио Новый Завет
+https://s.ruworship.ru:4035/stream
+
+#EXTINF:-1,Радио Псалом
+https://s.ruworship.ru:4025/stream
+
+#EXTINF:-1,На пути
+https://stream.naputi.info/hi
+
+#EXTINF:-1,Слово Благодати
+https://c13.radioboss.fm:18516/stream
+
+#EXTINF:-1,Голос надежды
+https://golosn.hostingradio.ru/golosn128.mp3
+
+#EXTINF:-1,Радио Ангел
+https://drh-connect.dline-media.com/radioangel
+
+#EXTINF:-1,Новое Радио Dance
+https://st.newradio.biz:8000/dance
+
+#EXTINF:-1,Открытое Слово
+https://rt.radioslovo.net:4395/radio?1780501971636
+
+#EXTINF:-1,DWG Radio RU
+https://server32349.streamplus.de/;stream.mp3/;type=mp3
+
+#EXTINF:-1,Голос надежды музыка
+http://proxima.shoutca.st:8881/music
+
+#EXTINF:-1,Живая Вода
+https://s2.radio.co/sd51a1666a/low
+
+#EXTINF:-1,Радио Славянской Баптистской Церкви
+http://149.56.175.167:5040/stream
+
+#EXTINF:-1,Машиах проповеди
+http://radio-tochka.com:6935/;stream.nsv
+
+#EXTINF:-1,Голос мира Музыка и пение
+https://golosmira.com:8021/music64.mp3
+
+#EXTINF:-1,Радио Свет
+http://74.117.153.133:8200/$1/stream.mp3;
+
+#EXTINF:-1,Трансмировое радио Беларусь
+https://eu3.fastcast4u.com/proxy/twr0?mp=/;
+
+#EXTINF:-1,Радіо канал благодаті
+http://noasrv.caster.fm:10001/live
+
+#EXTINF:-1,СМЦ Вифания музыка
+http://livestream.bethanysmc.org:8008/songs.mp3
+
+#EXTINF:-1,Голос Мира
+http://sv1.golosmira.com:8041/rgm.mp3
+
+#EXTINF:-1,Радио Вера
+http://radiovera.hostingradio.ru:8007/radiovera64.aacp
+
+#EXTINF:-1,Маяк Віри
+http://noasrv.caster.fm:10134/stream
+
+#EXTINF:-1,Теос
+https://stream.teos.media:1045/stream
+
+#EXTINF:-1,Propovedi 24
+http://s5.radioheart.ru:8018/live
+
+#EXTINF:-1,Новое Радио Gospel
+https://st.newradio.biz:8000/gospel
+
+#EXTINF:-1,Радио Поклонение
+http://radio.poklonenie.com:8000/airtime_128
+
+#EXTINF:-1,СМЦ Вифания проповеди
+http://livestream.bethanysmc.org:8008/emmlive_archive.mp3
+
+#EXTINF:-1,Пилигрим музыка
+https://radiopilgrim.ru/icecast/live
+
+#EXTINF:-1,Пилигрим-Библия Новый Завет
+https://radiopilgrim.ru/icecast/bible
+
+#EXTINF:-1,Новое Радио Hit
+https://st.newradio.biz:8000/hit
+
+#EXTINF:-1,Слово Истины
+http://s3.radioheart.ru:8036/RH460
+
+#EXTINF:-1,Авто Радио «Открытое Слово»
+https://rt.radioslovo.net:4145/stream
+
+#EXTINF:-1,Мой Город
+http://65.19.173.132:2958/;stream.mp3
+
+#EXTINF:-1,Радио RuChristmas
+https://s.ruworship.ru:8075/radio
+
+#EXTINF:-1,Propovedi 24 Музыка
+http://5.45.80.27:8000/music
+
+#EXTINF:-1,Инструментальная Христианская музыка
+https://rt.radioslovo.net:4275/stream
+
+#EXTINF:-1,Голос Истины
+https://listen8.myradio24.com/christian
+
+#EXTINF:-1,Голос мира Чтение Библии
+https://sv5.golosmira.com/listen/bible/rgm24.mp3
+
+#EXTINF:-1,Радио Христианская Песня
+https://pu.xpradio.ru:4085/radio
+
+#EXTINF:-1,Новое Радио Light
+https://st.newradio.biz:8000/light
+
+#EXTINF:-1,Свободное радио
+https://stream.svobodnoe.media/freemp3
+
+#EXTINF:-1,Радио СВЕТ | Портлендское Радио
+http://74.117.153.133:8200/$1/stream.mp3;
+
+#EXTINF:-1,Голос мира музыка
+http://65.121.83.51:8011/music.mp3
+
+#EXTINF:-1,Истина-ФМ
+https://c18.radioboss.fm:8475/stream
+
+#EXTINF:-1,СД Радио музыка
+http://sdradio.ru:8000/drugoe-muz
+
+#EXTINF:-1,ИИСУСОСЛАВИЕ
+https://listen7.myradio24.com/jesusmusic
+
+#EXTINF:-1,Radio EL-HI / ЭльХай
+https://a2.asurahosting.com:6760/radio.mp3
+
+#EXTINF:-1,Дом Божий
+http://radio.homeofgod.org:8000/stream
+
+#EXTINF:-1,Жива Хвиля Live Wave Radio
+http://stream.radiojar.com/h3r5y5xzmkeuv
+
+#EXTINF:-1,Славянская церковь Троицы
+http://s2.voscast.com:10258/;stream.mp3
+
+#EXTINF:-1,Propovedi 24 Новый Завет
+http://s4.radioheart.ru:8018/NZ
+
+#EXTINF:-1,Propovedi 24 Ветхий Завет
+http://s1.radioheart.ru:8022/VZ
+
+#EXTINF:-1,Новое Радио Drive
+https://st.newradio.biz:8000/drive
+
+#EXTINF:-1,Мир вокруг нас
+https://fpsnew1.listen2myradio.com:2199/listenAll.php?ip=195.69.221.119&port=8017&type=s2&mount=live
+
+#EXTINF:-1,Новы Запавет на беларускай мове
+https://rt.radioslovo.net:1115/stream
+
+#EXTINF:-1,Голос Истины Радио
+https://listen8.myradio24.com/christian
+
+#EXTINF:-1,Радио J-Rock
+https://nradio.net/jrock
+
+#EXTINF:-1,Новое сердце
+https://myradio24.org/dvachu
+
+#EXTINF:-1,Нове Життя
+https://online.novezhitya.net:8000/nlradio_ua-mid.aac
+
+#EXTINF:-1,Голос мира -проповеди и беседы
+https://sv5.golosmira.com/listen/golos_mira/pr
+
+#EXTINF:-1,Голос мира - песни прошлых лет
+https://sv5.golosmira.com/listen/music/music56.mp3
+
+#EXTINF:-1,RadioMv Ветхий Завет
+https://stream.radiomv.com/slavic-ot/stream.mp3
+
+#EXTINF:-1,Радио Propovedi24 Новый Завет
+https://propovedi24.ru/waves/bible/1%20%D0%9C%D0%B0%D1%82%D1%84%D0%B5%D1%8F%2C%20%D0%B3%D0%BB%D0%B0%D0%B2%D0%B0%201.mp3
+
+#EXTINF:-1,RadioMv Новый Завет
+https://stream.radiomv.com/slavic-nt/stream.mp3
+
+#EXTINF:-1,Три ангела
+https://radio.3angels.ru/live
+
+#EXTINF:-1,Три ангела
+https://radio.3angels.ru/live
+
+#EXTINF:-1,Радио НОВЫЙ ЗАВЕТ (совр.перевод)
+https://s.ruworship.ru:8145/radio
+
+#EXTINF:-1,Радио Машиах проповеди
+http://radio-tochka.com:6935/;
+
+#EXTINF:-1,Братские встречи
+https://rt.radioslovo.net:4135/stream
+
+#EXTINF:-1,Відкрите Слово
+https://rt.radioslovo.net:5005/radio
+
+#EXTINF:-1,БИБЛИЯ ПО ПЛАНУ
+http://s.ruworship.ru:8170/stream
+
+#EXTINF:-1,ИИСУСОСЛАВИЕ
+https://listen7.myradio24.com/jesusmusic
+
+#EXTINF:-1,Радио JESUS
+https://node-11.zeno.fm/dsnyqpbds7zuv?rj-ttl=5&rj-tok=AAABc_qRgasAliLulvOnp-9YjA
+
+#EXTINF:-1,Радио Небо
+http://s3.voscast.com:9782/stream
+
+#EXTINF:-1,«Открытое Слово» Ветхий Завет
+https://rt.radioslovo.net:4165/stream
+
+#EXTINF:-1,«Открытое Слово» Новый Завет
+https://rt.radioslovo.net:4055/stream
+
+#EXTINF:-1,Инструментальная Христианская музыка
+https://rt.radioslovo.net:4275/stream
+
+#EXTINF:-1,Авто Радио «Открытое Слово»
+https://rt.radioslovo.net:4145/stream
+
+#EXTINF:-1,Волна надежды
+http://hoffnungswelle.org:8000/russkaja
+
+#EXTINF:-1,Свободное радио
+https://stream.svobodnoe.media/freemp3
+
+#EXTINF:-1,Отчий дом
+http://www.odradio.ru:8000/preaching
+
+#EXTINF:-1,Radio EL-HI / ЭльХай
+https://a2.asurahosting.com:6760/radio.mp3
+
+#EXTINF:-1,ChristMusikLife
+http://ic6.101.ru:8000/p788585
+
+#EXTINF:-1,Маяк Віри
+http://noasrv.caster.fm:10134/stream
+
+#EXTINF:-1,Русское радио worship
+http://185.212.148.253:8000/worship
+
+#EXTINF:-1,Радио Лютер
+https://c4.radioboss.fm:18064/stream
+
+#EXTINF:-1,Славянское Лютеранское Радио
+https://theonestopradio.com/stream?url=http://s01.radio-tochka.com:6040/;
+
+#EXTINF:-1,Радио “Пульс Веры” – Minneapolis, MN
+https://13683.live.streamtheworld.com/SP_R2314979.mp3
+
+#EXTINF:-1,Радио "Доброе сражение веры"
+https://c13.radioboss.fm:8636/stream
+
+#EXTINF:-1,Наше радио Портленд
+http://185.69.152.141:8000/nashe-radio.mp3
+
+#EXTINF:-1,Радио церкви города Стейт Колледж
+https://usa13.fastcast4u.com/proxy/statecol?mp=/1
+
+#EXTINF:-1,радио Горизонт
+http://178.33.138.231:8010/stream?1541164802910
+
+#EXTINF:-1,Радио МЁД
+http://hyradio.radioca.st/stream
+
+#EXTINF:-1,Жива Хвиля Live Wave Radio
+http://stream.radiojar.com/h3r5y5xzmkeuv
+
+#EXTINF:-1,BBN - Сеть Библейского Вещания
+https://bbnrussian-lh.akamaihd.net/i/BibleBroadcasting_Russianios@87763/master.m3u8
+
+#EXTINF:-1,Радио Христианская Песня
+https://pu.xpradio.ru:4085/radio
+
+#EXTINF:-1,Открытое Слово
+https://rt.radioslovo.net:4395/radio?1780501971636
+
+#EXTINF:-1,Голос Пилигрима Worship
+https://cast4.my-control-panel.com/proxy/pilgrims/stream
+
+#EXTINF:-1,Голос Пилигрима
+https://cast4.asurahosting.com/proxy/pilgrim1/stream
+
+#EXTINF:-1,Позитивное Радио Португалия
+https://nl.digitalrm.pt:8076/stream?1709148119153
+
+#EXTINF:-1,Позитивное Радио Франция
+https://nl.digitalrm.pt:8078/stream?1709148265854
+
+#EXTINF:-1,Позитивное Радио Россия
+https://nl.digitalrm.pt:8142/stream?1599409797169
+
+#EXTINF:-1,Радио Поклонение
+http://radio.poklonenie.com:8000/airtime_128
+
+#EXTINF:-1,RadioMV Музыка
+https://stream.radiomv.com/stream/slavic-music.m3u
+
+#EXTINF:-1,Машиах проповеди
+http://radio-tochka.com:6935/;stream.nsv
+
+#EXTINF:-1,Радио СВЕТ | Портлендское Радио
+http://74.117.153.133:8200/$1/stream.mp3;
+
+#EXTINF:-1,Радио Новый Завет
+https://s.ruworship.ru:4035/stream
+
+#EXTINF:-1,Новое радио Детям
+https://st.newradio.biz:8000/kids?1780501235495
+
+#EXTINF:-1,Слово Истины
+http://s3.radioheart.ru:8036/RH460
+
+#EXTINF:-1,Радио RuChristmas
+https://s.ruworship.ru:8075/radio
+
+#EXTINF:-1,Радио Псалом
+https://s.ruworship.ru:4025/stream
+
+#EXTINF:-1,Образ
+http://213.177.106.78:8006/;?6766
+
+#EXTINF:-1,Радио Радонеж
+http://icecast.radonezh.cdnvideo.ru:8000/rad128
+
+#EXTINF:-1,Радио МСС
+http://85.172.206.196:8000/;?type=http&nocache=63&1709149245667
+
+#EXTINF:-1,Голос мира Чтение Библии
+https://sv5.golosmira.com/listen/bible/rgm24.mp3
+
+#EXTINF:-1,Голос мира Музыка и пение
+https://golosmira.com:8021/music64.mp3
+
+#EXTINF:-1,Голос Истины
+https://listen8.myradio24.com/christian
+
+#EXTINF:-1,Propovedi 24 Новый Завет
+http://s4.radioheart.ru:8018/NZ
+
+#EXTINF:-1,Propovedi 24 Ветхий Завет
+http://s1.radioheart.ru:8022/VZ
+
+#EXTINF:-1,Славянская церковь Троицы
+http://s2.voscast.com:10258/;stream.mp3
+
+#EXTINF:-1,Слово Благодати
+https://c13.radioboss.fm:18516/stream
+
+#EXTINF:-1,Радио “Filadelfia”
+http://usa9-vn.mixstream.net:8088/;
+
+#EXTINF:-1,Радио Славянской Баптистской Церкви
+http://149.56.175.167:5040/stream
+
+#EXTINF:-1,Слово благодати (Европа и Азия)
+https://c13.radioboss.fm:18516/stream
+
+#EXTINF:-1,Дом Божий
+http://radio.homeofgod.org:8000/stream
+
+#EXTINF:-1,Пилигрим-Библия Новый Завет
+https://radiopilgrim.ru/icecast/bible
+
+#EXTINF:-1,Пилигрим музыка
+https://radiopilgrim.ru/icecast/live
+
+#EXTINF:-1,СД Радио музыка
+http://sdradio.ru:8000/drugoe-muz
+
+#EXTINF:-1,СД Радио
+http://sdradio.ru:8000/drugoe
+
+#EXTINF:-1,Propovedi 24 Музыка
+http://5.45.80.27:8000/music
+
+#EXTINF:-1,Propovedi 24
+http://s5.radioheart.ru:8018/live
+
+#EXTINF:-1,DWG Radio RU
+https://server32349.streamplus.de/;stream.mp3/;type=mp3
+
+#EXTINF:-1,Трансмировое радио Беларусь
+https://eu3.fastcast4u.com/proxy/twr0?mp=/;
+
+#EXTINF:-1,Голос надежды музыка
+http://proxima.shoutca.st:8881/music
+
+#EXTINF:-1,Голос надежды
+https://golosn.hostingradio.ru/golosn128.mp3
+
+#EXTINF:-1,Голос мира музыка
+http://65.121.83.51:8011/music.mp3
+
+#EXTINF:-1,Голос Мира
+http://sv1.golosmira.com:8041/rgm.mp3
+
+#EXTINF:-1,Радіо Марія
+http://91.203.4.121:8000/stream160
+
+#EXTINF:-1,ТЕРН
+http://stream2.radiostyle.ru:8002/musicterninfo
+
+#EXTINF:-1,СМЦ Вифания музыка
+http://livestream.bethanysmc.org:8008/songs.mp3
+
+#EXTINF:-1,СМЦ Вифания проповеди
+http://livestream.bethanysmc.org:8008/emmlive_archive.mp3
+
+#EXTINF:-1,Мой Город
+http://65.19.173.132:2958/;stream.mp3
+
+#EXTINF:-1,Истина-ФМ
+https://c18.radioboss.fm:8475/stream
+
+#EXTINF:-1,Радиостанция Центр / Radio Center
+https://billowing-darkness-996d.dufftie.workers.dev/
+
+#EXTINF:-1,На пути
+https://stream.naputi.info/hi
+
+#EXTINF:-1,Бог фм
+http://bogfm.org:8000/bogfm
+
+#EXTINF:-1,Радио Свет
+http://74.117.153.133:8200/$1/stream.mp3;
+
+#EXTINF:-1,Мессианское радио Орэну
+myradio24.com/ru/player/orenu
+
+#EXTINF:-1,Новое Радио Dance
+https://st.newradio.biz:8000/dance
+
+#EXTINF:-1,Новое Радио Drive
+https://st.newradio.biz:8000/drive
+
+#EXTINF:-1,Новое Радио Light
+https://st.newradio.biz:8000/light
+
+#EXTINF:-1,Новое Радио Hit
+https://st.newradio.biz:8000/hit
+
+#EXTINF:-1,Новое Радио Injil
+https://st.newradio.biz:8000/injil
+
+#EXTINF:-1,Новое Радио Gospel
+https://st.newradio.biz:8000/gospel
+
+#EXTINF:-1,City Эдем
+https://listen7.myradio24.com/cityeden
+
+#EXTINF:-1,Живая Вода
+https://s2.radio.co/sd51a1666a/low
+
+#EXTINF:-1,Радіо канал благодаті
+http://noasrv.caster.fm:10001/live
+
+#EXTINF:-1,Радио Вера
+http://radiovera.hostingradio.ru:8007/radiovera64.aacp
+
+#EXTINF:-1,Три Ангела
+https://radio.3angels.ru/live
+
+#EXTINF:-1,Семейное Радио Эли
+https://icecast.pereraadio.ee:9000/Semeinoje
+
+#EXTINF:-1,Русское Христианское Радио
+http://193.124.178.28:8100/stream
+
+#EXTINF:-1,Теос
+https://stream.teos.media:1045/stream
+
+#EXTINF:-1,Чистая волна
+https://stream.purewave.ru:8443/live128.mp3
+
+#EXTINF:-1,Трансмировое радио
+https://eu3.fastcast4u.com/proxy/twr0?mp=/;
+
+#EXTINF:-1,Голос Надії
+http://stream.hope.ua:7777/golos/128
+
+#EXTINF:-1,Світле радіо Еммануїл
+https://online.svitle.org:6729/fm
+
+#EXTINF:-1,Радио Ангел
+https://drh-connect.dline-media.com/radioangel
+
+#EXTINF:-1,Пилигрим
+https://radiopilgrim.ru/icecast/live
+
+#EXTINF:-1,RadioMv Славянское
+https://prcz2.radiomv.live:8452/slavic.mp3
+
+#EXTINF:-1,Ru Worship
+https://s.ruworship.ru:8005/radio
+
+#EXTINF:-1,Детское христианское радио
+https://live.detskoeradio.org/radio.mp3
+
+#EXTINF:-1,Волна Счастья
+https://listen.radioking.com/radio/562580/stream/622265
+
+#EXTINF:-1,Христиаское радио Сибири
+https://listen10.myradio24.com/63908
+
+#EXTINF:-1,Радио 123
+https://de1.internet-radio.com/proxy/belradio123/stream
+
+#EXTINF:-1,Новая жизнь
+https://nlradio.net/stream/nlradio-low.aac
+
+#EXTINF:-1,Радіо Марія
+http://91.203.4.121:8000/stream160
+
+#EXTINF:-1,Волна Счастья
+https://listen.radioking.com/radio/562580/stream/622265
+
+#EXTINF:-1,Радіо Канал Благодаті
+http://noasrv.caster.fm:10001/live
+
+#EXTINF:-1,Голос надії
+https://s4.radio.co/s052c88338/listen
+
+#EXTINF:-1,Гэр бүлийн Радио
+https://c2.radioboss.fm/stream/394
+
+#EXTINF:-1,Herrlichkeit fuer Сhristus
+https://herrlichkeit-fuer-christus.stream.laut.fm/herrlichkeit-fuer-christus
+
+#EXTINF:-1,Эден хотын Христийн радио (на русском)
+https://myradio24.org/cityeden
+
+#EXTINF:-1,Радiо Нове Життя
+https://online.novezhitya.net:8000/nlradio_ua-hi.aac
+
+#EXTINF:-1,Радио Марија Македонија
+http://dreamsiteradiocp.com:8118/stream.mp3
+
+#EXTINF:-1,Волна надежды
+http://hoffnungswelle.org:8000/russkaja
+
+#EXTINF:-1,Радио 3:16
+https://stream.3-16.bg:8010/radio.mp3
+
+#EXTINF:-1 tvg-name="Спас ТВ" tvg-logo="https://profi-rus.narod.ru/iptv/logo/2s.png" ,Спас
+#EXTGRP:ТВ
+http://spas.mediacdn.ru/cdn/spas/playlist_sdhigh.m3u8
+
+
+#EXTINF:-1 tvg-name="Союз" tvg-logo="https://profi-rus.narod.ru/iptv/logo/1s.png" ,Союз
+#EXTGRP:ТВ
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+
+
+#EXTINF:-1 tvg-name="Радость_Моя" tvg-logo="https://profi-rus.narod.ru/iptv/logo/3r.png" ,Радость Моя
+#EXTGRP:ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 YaBrowser/23.3.1.895 Yowser/2.5 Safari/537.36
+https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/6rr.png" ,Радио «Радонеж»
+#EXTGRP:Радио
+http://icecast.radonezh.cdnvideo.ru:8000/rad128
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/8p.png" ,Радио «Санкт-Петербурга»
+#EXTGRP:Радио
+http://radio-spb.rusk.ru:8000/stream
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/17ss.png" ,Радио «Спасение»
+#EXTGRP:Радио
+http://s2.voscast.com:7584/stream
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/13e.png" ,Радио «Евангелие»
+#EXTGRP:Радио
+http://radio-tochka.com:6095/;stream.mp3
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/7v.png" ,Радио «Вера»
+#EXTGRP:Радио
+http://radiovera.hostingradio.ru:8007/radiovera_128
+
+
+#EXTINF:-1 tvg-name="TV Hram" tvg-logo="https://profi-rus.narod.ru/iptv/logo/30sh.png" ,Храм
+#EXTGRP:ТВ
+https://vod1.laki.eu/live/hram/index.m3u8
+
+
+#EXTINF:-1 tvg-name="Plovdiv Orthodox TV" tvg-logo="https://profi-rus.narod.ru/iptv/logo/31pd.png" ,Пловдив
+#EXTGRP:ТВ
+http://tv.plovdivskamitropolia.bg:1935/live/pptv.stream/playlist.m3u8
+
+
+#EXTINF:-1 tvg-name="4E" tvg-logo="https://profi-rus.narod.ru/iptv/logo/31pd.png" ,4E
+#EXTGRP:ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) #AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.174 YaBrowser/22.1.6.766 Yowser/2.5 Safari/537.36
+# http://eu2.tv4e.gr:1935/live/smil:myStream.sdp.smil/playlist.m3u8
+
+
+#EXTINF:-1 tvg-name="Глас" tvg-logo="https://profi-rus.narod.ru/iptv/logo/4g.png" ,Глас
+#EXTGRP:ТВ
+#http://g7.wi.com.ua/hls/glassru.m3u8
+
+
+#EXTINF:-1 tvg-name="МузСоюз" tvg-logo="https://profi-rus.narod.ru/iptv/logo/5m.png" ,Муз Союз
+#EXTGRP:ТВ
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/9v.png" ,Радио «Воскресение»
+#EXTGRP:Радио
+http://217.24.181.164:8000/stream.mp3
+
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/14g.png" ,Радио «Глаголъ»
+#EXTGRP:Радио
+http://s4.radioheart.ru:8007/8080
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/16o.png" ,Радио «Orthodox chants»
+#EXTGRP:Радио
+http://orthodox-chants.ru:8000/128kb
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/11b.png" ,Радио «Благовещение»
+#EXTGRP:Радио
+http://radio-blagoveshchenie.ru:10000/stream
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/12l.png" ,Радио «Луг Духовный»
+#EXTGRP:Радио
+http://radioveramolitva128mp3.streamr.ru
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/18o.png" ,Радио «Образ»
+#EXTGRP:Радио
+http://213.177.106.78:8006/
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/19b.png" ,Радио «Благо»
+#EXTGRP:Радио
+https://live.radioblago.ru/live-1.mp3
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/21o.png" ,Оптина
+#EXTGRP:Радио
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 YaBrowser/23.3.1.895 Yowser/2.5 Safari/537.36
+https://optina.s02.radio-tochka.com:5075/stream
+
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/21o.png" ,Святогорская Лавра
+#EXTGRP:Радио
+#http://svlavra.ddns.net:8000/svlavra
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/23r.png" ,Радио «The Rudder»
+#EXTGRP:Радио
+http://radio.myocn.net:8080/;stream/1
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/25or.png" ,Радио Orthodoxia (17:00-22:00)
+#EXTGRP:Радио
+https://stream.orthodoxia.pl/stream192.mp3
+
+
+#EXTINF:-1 tvg-logo="https://profi-rus.narod.ru/iptv/logo/21o.png" ,Радио Doxologia
+#EXTGRP:Радио
+https://rlive.doxologia.ro/stream.mp3
+
+#EXTINF:-1,Читаем Евангелие (синод.)
+https://radio.azbyka.ru/evangelie
+
+
+#EXTINF:-1,Читаем Евангелие (цся)
+https://radio.azbyka.ru/chitaem-evangelie-csya
+
+
+#EXTINF:-1,Читаем Евангелие (синод. муз.)
+https://radio.azbyka.ru/chitaem-evangelie-sinod-muz
+
+
+#EXTINF:-1,Неусыпаемая Псалтирь (цся)
+https://radio.azbyka.ru/psaltir
+
+
+#EXTINF:-1,Неусыпаемая Псалтирь (рус)
+https://radio.azbyka.ru/psaltir-rus
+
+
+#EXTINF:-1,Неусыпаемая Псалтирь (рус. муз.)
+https://radio.azbyka.ru/psaltir-rus-muz
+
+
+#EXTINF:-1,Читаем Добротолюбие
+https://radio.azbyka.ru/dobrotolubie
+
+
+#EXTINF:-1,Жития святых
+https://radio.azbyka.ru/lives
+
+
+#EXTINF:-1,Азбука молитвы
+https://radio.azbyka.ru/azbyka-molitvy
+
+
+#EXTINF:-1,Знаменные песнопения
+https://radio.azbyka.ru/znamennye-pesnopenija
+
+
+#EXTINF:-1,Град Петров
+https://stream.grad-petrov.ru:8094/aac
+
+
+#EXTINF:-1,Радонеж
+https://icecast-radonezh.cdnvideo.ru/rad128
+
+
+#EXTINF:-1,Радио ВЕРА
+https://radiovera.hostingradio.ru:8007/radiovera_128
+
+
+#EXTINF:-1,Благо
+https://live.radioblago.ru/live-1.mp3
+
+#EXTINF:-1 tvg-logo="http://radio.pervii.com/im/0/1576144330.jpg" group-title="CHRISTIAN Radio - radio.pervii.com", Radio Slovo Ljubve - 128 kbit/s
+http://160.153.245.85:8000
+
+#EXTINF:-1 tvg-logo="http://radio.pervii.com/im/0/1576144330.jpg" group-title="CHRISTIAN Radio", Radio Slovo Ljubve - 128 kbit/s
+http://160.153.245.85:8000
+
+#EXTINF:-1 tvg-logo="http://radio.pervii.com/im/0/1576144330.jpg" group-title="CHRISTIAN Radio - radio.pervii.com", Radio Slovo Ljubve - 128 kbit/s
+http://160.153.245.85:8000
